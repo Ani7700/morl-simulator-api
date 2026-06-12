@@ -1,0 +1,10 @@
+# Render Blueprint — one-click deploy of the simulator API.
+# In Render: New > Blueprint, point it at the repo containing this file.
+services:
+  - type: web
+    name: morl-simulator-api
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    plan: free
+    healthCheckPath: /health
+    autoDeploy: true
